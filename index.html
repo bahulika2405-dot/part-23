@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RecipeJS</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>🍳 RecipeJS</h1>
+    <div class="search-container">
+      <input id="search-input" type="text" placeholder="Search recipes..." />
+      <button id="clear-search">✖</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="controls">
+      <button data-filter="all">All</button>
+      <button data-filter="favorites">❤️ Favorites Only</button>
+    </div>
+
+    <p id="recipe-counter"></p>
+
+    <div id="recipe-container" class="recipe-grid"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

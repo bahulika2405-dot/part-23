@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fafafa;
+}
+
+header {
+  background: #ff7043;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.search-container {
+  margin-top: 10px;
+}
+
+#search-input {
+  padding: 8px;
+  width: 200px;
+}
+
+#clear-search {
+  padding: 8px;
+  display: none;
+  cursor: pointer;
+}
+
+.controls {
+  margin: 1rem;
+  text-align: center;
+}
+
+.controls button {
+  padding: 8px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#recipe-counter {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.recipe-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.recipe-card {
+  background: white;
+  width: 250px;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.favorite-btn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.favorite {
+  color: red;
+}
